@@ -1,0 +1,37 @@
+[
+  {
+    "video_name": "video_01",
+    "status": "ok",
+    "annotated_frames": 81,
+    "annotated_video": "C:\\Users\\obili\\OneDrive\\Desktop\\4th_year_project\\Pose_Estimation\\infant_pose_project\\outputs\\annotated_videos\\video_01_annotated.mp4",
+    "contact_sheet": "C:\\Users\\obili\\OneDrive\\Desktop\\4th_year_project\\Pose_Estimation\\infant_pose_project\\outputs\\visualizations\\video_01_skeleton_sheet.png"
+  },
+  {
+    "video_name": "video_02",
+    "status": "ok",
+    "annotated_frames": 81,
+    "annotated_video": "C:\\Users\\obili\\OneDrive\\Desktop\\4th_year_project\\Pose_Estimation\\infant_pose_project\\outputs\\annotated_videos\\video_02_annotated.mp4",
+    "contact_sheet": "C:\\Users\\obili\\OneDrive\\Desktop\\4th_year_project\\Pose_Estimation\\infant_pose_project\\outputs\\visualizations\\video_02_skeleton_sheet.png"
+  },
+  {
+    "video_name": "video_03",
+    "status": "ok",
+    "annotated_frames": 77,
+    "annotated_video": "C:\\Users\\obili\\OneDrive\\Desktop\\4th_year_project\\Pose_Estimation\\infant_pose_project\\outputs\\annotated_videos\\video_03_annotated.mp4",
+    "contact_sheet": "C:\\Users\\obili\\OneDrive\\Desktop\\4th_year_project\\Pose_Estimation\\infant_pose_project\\outputs\\visualizations\\video_03_skeleton_sheet.png"
+  },
+  {
+    "video_name": "video_04",
+    "status": "ok",
+    "annotated_frames": 24,
+    "annotated_video": "C:\\Users\\obili\\OneDrive\\Desktop\\4th_year_project\\Pose_Estimation\\infant_pose_project\\outputs\\annotated_videos\\video_04_annotated.mp4",
+    "contact_sheet": "C:\\Users\\obili\\OneDrive\\Desktop\\4th_year_project\\Pose_Estimation\\infant_pose_project\\outputs\\visualizations\\video_04_skeleton_sheet.png"
+  },
+  {
+    "video_name": "video_05",
+    "status": "ok",
+    "annotated_frames": 81,
+    "annotated_video": "C:\\Users\\obili\\OneDrive\\Desktop\\4th_year_project\\Pose_Estimation\\infant_pose_project\\outputs\\annotated_videos\\video_05_annotated.mp4",
+    "contact_sheet": "C:\\Users\\obili\\OneDrive\\Desktop\\4th_year_project\\Pose_Estimation\\infant_pose_project\\outputs\\visualizations\\video_05_skeleton_sheet.png"
+  }
+]

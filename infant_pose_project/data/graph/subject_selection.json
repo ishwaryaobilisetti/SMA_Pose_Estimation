@@ -1,0 +1,4358 @@
+{
+  "video_01": {
+    "video_name": "video_01",
+    "primary_track_steps": 81,
+    "primary_track_person_ids": [
+      1
+    ],
+    "track_score": 2009.57,
+    "status_counts": {
+      "accepted_primary": 81,
+      "accepted_continuation": 0,
+      "ambiguous": 0,
+      "no_detection": 0
+    },
+    "frames": [
+      {
+        "step": 0,
+        "frame_number": 0,
+        "timestamp_seconds": 0.0,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 1,
+        "frame_number": 15,
+        "timestamp_seconds": 0.501,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 2,
+        "frame_number": 30,
+        "timestamp_seconds": 1.001,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 3,
+        "frame_number": 45,
+        "timestamp_seconds": 1.502,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 4,
+        "frame_number": 60,
+        "timestamp_seconds": 2.002,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 5,
+        "frame_number": 75,
+        "timestamp_seconds": 2.503,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 6,
+        "frame_number": 90,
+        "timestamp_seconds": 3.003,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 7,
+        "frame_number": 105,
+        "timestamp_seconds": 3.504,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 8,
+        "frame_number": 120,
+        "timestamp_seconds": 4.004,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 9,
+        "frame_number": 135,
+        "timestamp_seconds": 4.505,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 10,
+        "frame_number": 150,
+        "timestamp_seconds": 5.005,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 11,
+        "frame_number": 165,
+        "timestamp_seconds": 5.506,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 12,
+        "frame_number": 180,
+        "timestamp_seconds": 6.006,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 13,
+        "frame_number": 195,
+        "timestamp_seconds": 6.507,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 14,
+        "frame_number": 210,
+        "timestamp_seconds": 7.007,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 15,
+        "frame_number": 225,
+        "timestamp_seconds": 7.508,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 16,
+        "frame_number": 240,
+        "timestamp_seconds": 8.008,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 17,
+        "frame_number": 255,
+        "timestamp_seconds": 8.509,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 18,
+        "frame_number": 270,
+        "timestamp_seconds": 9.009,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 19,
+        "frame_number": 285,
+        "timestamp_seconds": 9.51,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 20,
+        "frame_number": 300,
+        "timestamp_seconds": 10.01,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 21,
+        "frame_number": 315,
+        "timestamp_seconds": 10.511,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 22,
+        "frame_number": 330,
+        "timestamp_seconds": 11.011,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 23,
+        "frame_number": 345,
+        "timestamp_seconds": 11.512,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 24,
+        "frame_number": 360,
+        "timestamp_seconds": 12.012,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 25,
+        "frame_number": 375,
+        "timestamp_seconds": 12.513,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 26,
+        "frame_number": 390,
+        "timestamp_seconds": 13.013,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 27,
+        "frame_number": 405,
+        "timestamp_seconds": 13.514,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 28,
+        "frame_number": 420,
+        "timestamp_seconds": 14.014,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 29,
+        "frame_number": 435,
+        "timestamp_seconds": 14.515,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 30,
+        "frame_number": 450,
+        "timestamp_seconds": 15.015,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 31,
+        "frame_number": 465,
+        "timestamp_seconds": 15.516,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 32,
+        "frame_number": 480,
+        "timestamp_seconds": 16.016,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 33,
+        "frame_number": 495,
+        "timestamp_seconds": 16.517,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 34,
+        "frame_number": 509,
+        "timestamp_seconds": 16.984,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 35,
+        "frame_number": 524,
+        "timestamp_seconds": 17.484,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 36,
+        "frame_number": 539,
+        "timestamp_seconds": 17.985,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 37,
+        "frame_number": 554,
+        "timestamp_seconds": 18.485,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 38,
+        "frame_number": 569,
+        "timestamp_seconds": 18.986,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 39,
+        "frame_number": 584,
+        "timestamp_seconds": 19.486,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 40,
+        "frame_number": 599,
+        "timestamp_seconds": 19.987,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 41,
+        "frame_number": 614,
+        "timestamp_seconds": 20.487,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 42,
+        "frame_number": 629,
+        "timestamp_seconds": 20.988,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 43,
+        "frame_number": 644,
+        "timestamp_seconds": 21.488,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 44,
+        "frame_number": 659,
+        "timestamp_seconds": 21.989,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 45,
+        "frame_number": 674,
+        "timestamp_seconds": 22.489,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 46,
+        "frame_number": 689,
+        "timestamp_seconds": 22.99,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 47,
+        "frame_number": 704,
+        "timestamp_seconds": 23.49,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 48,
+        "frame_number": 719,
+        "timestamp_seconds": 23.991,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 49,
+        "frame_number": 734,
+        "timestamp_seconds": 24.491,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 50,
+        "frame_number": 749,
+        "timestamp_seconds": 24.992,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 51,
+        "frame_number": 764,
+        "timestamp_seconds": 25.492,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 52,
+        "frame_number": 779,
+        "timestamp_seconds": 25.993,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 53,
+        "frame_number": 794,
+        "timestamp_seconds": 26.493,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 54,
+        "frame_number": 809,
+        "timestamp_seconds": 26.994,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 55,
+        "frame_number": 824,
+        "timestamp_seconds": 27.494,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 56,
+        "frame_number": 839,
+        "timestamp_seconds": 27.995,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 57,
+        "frame_number": 854,
+        "timestamp_seconds": 28.495,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 58,
+        "frame_number": 869,
+        "timestamp_seconds": 28.996,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 59,
+        "frame_number": 884,
+        "timestamp_seconds": 29.496,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 60,
+        "frame_number": 899,
+        "timestamp_seconds": 29.997,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 61,
+        "frame_number": 914,
+        "timestamp_seconds": 30.497,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 62,
+        "frame_number": 929,
+        "timestamp_seconds": 30.998,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 63,
+        "frame_number": 944,
+        "timestamp_seconds": 31.498,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 64,
+        "frame_number": 959,
+        "timestamp_seconds": 31.999,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 65,
+        "frame_number": 974,
+        "timestamp_seconds": 32.499,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 66,
+        "frame_number": 989,
+        "timestamp_seconds": 33.0,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 67,
+        "frame_number": 1004,
+        "timestamp_seconds": 33.5,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 68,
+        "frame_number": 1019,
+        "timestamp_seconds": 34.001,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 69,
+        "frame_number": 1034,
+        "timestamp_seconds": 34.501,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 70,
+        "frame_number": 1049,
+        "timestamp_seconds": 35.002,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 71,
+        "frame_number": 1064,
+        "timestamp_seconds": 35.502,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 72,
+        "frame_number": 1079,
+        "timestamp_seconds": 36.003,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 73,
+        "frame_number": 1094,
+        "timestamp_seconds": 36.503,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 74,
+        "frame_number": 1109,
+        "timestamp_seconds": 37.004,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 75,
+        "frame_number": 1124,
+        "timestamp_seconds": 37.504,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 76,
+        "frame_number": 1139,
+        "timestamp_seconds": 38.005,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 77,
+        "frame_number": 1154,
+        "timestamp_seconds": 38.505,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 78,
+        "frame_number": 1169,
+        "timestamp_seconds": 39.006,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 79,
+        "frame_number": 1184,
+        "timestamp_seconds": 39.506,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 80,
+        "frame_number": 1199,
+        "timestamp_seconds": 40.007,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      }
+    ]
+  },
+  "video_02": {
+    "video_name": "video_02",
+    "primary_track_steps": 81,
+    "primary_track_person_ids": [
+      1
+    ],
+    "track_score": 1743.808,
+    "status_counts": {
+      "accepted_primary": 81,
+      "accepted_continuation": 0,
+      "ambiguous": 0,
+      "no_detection": 0
+    },
+    "frames": [
+      {
+        "step": 0,
+        "frame_number": 0,
+        "timestamp_seconds": 0.0,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 1,
+        "frame_number": 15,
+        "timestamp_seconds": 0.501,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 2,
+        "frame_number": 30,
+        "timestamp_seconds": 1.001,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 3,
+        "frame_number": 45,
+        "timestamp_seconds": 1.502,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 4,
+        "frame_number": 60,
+        "timestamp_seconds": 2.002,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 5,
+        "frame_number": 75,
+        "timestamp_seconds": 2.503,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 6,
+        "frame_number": 90,
+        "timestamp_seconds": 3.003,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 7,
+        "frame_number": 105,
+        "timestamp_seconds": 3.504,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 8,
+        "frame_number": 120,
+        "timestamp_seconds": 4.004,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 9,
+        "frame_number": 135,
+        "timestamp_seconds": 4.505,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 10,
+        "frame_number": 150,
+        "timestamp_seconds": 5.005,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1,
+          2
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 11,
+        "frame_number": 165,
+        "timestamp_seconds": 5.506,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1,
+          2
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 12,
+        "frame_number": 180,
+        "timestamp_seconds": 6.006,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 13,
+        "frame_number": 195,
+        "timestamp_seconds": 6.507,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 14,
+        "frame_number": 210,
+        "timestamp_seconds": 7.007,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 15,
+        "frame_number": 225,
+        "timestamp_seconds": 7.508,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 16,
+        "frame_number": 240,
+        "timestamp_seconds": 8.008,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 17,
+        "frame_number": 255,
+        "timestamp_seconds": 8.509,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 18,
+        "frame_number": 270,
+        "timestamp_seconds": 9.009,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 19,
+        "frame_number": 285,
+        "timestamp_seconds": 9.51,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 20,
+        "frame_number": 300,
+        "timestamp_seconds": 10.01,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 21,
+        "frame_number": 315,
+        "timestamp_seconds": 10.511,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 22,
+        "frame_number": 330,
+        "timestamp_seconds": 11.011,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 23,
+        "frame_number": 345,
+        "timestamp_seconds": 11.512,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 24,
+        "frame_number": 360,
+        "timestamp_seconds": 12.012,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 25,
+        "frame_number": 375,
+        "timestamp_seconds": 12.513,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 26,
+        "frame_number": 390,
+        "timestamp_seconds": 13.013,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 27,
+        "frame_number": 405,
+        "timestamp_seconds": 13.514,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 28,
+        "frame_number": 420,
+        "timestamp_seconds": 14.014,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 29,
+        "frame_number": 435,
+        "timestamp_seconds": 14.515,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 30,
+        "frame_number": 450,
+        "timestamp_seconds": 15.015,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 31,
+        "frame_number": 465,
+        "timestamp_seconds": 15.516,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 32,
+        "frame_number": 480,
+        "timestamp_seconds": 16.016,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 33,
+        "frame_number": 495,
+        "timestamp_seconds": 16.517,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 34,
+        "frame_number": 509,
+        "timestamp_seconds": 16.984,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 35,
+        "frame_number": 524,
+        "timestamp_seconds": 17.484,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 36,
+        "frame_number": 539,
+        "timestamp_seconds": 17.985,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 37,
+        "frame_number": 554,
+        "timestamp_seconds": 18.485,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 38,
+        "frame_number": 569,
+        "timestamp_seconds": 18.986,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 39,
+        "frame_number": 584,
+        "timestamp_seconds": 19.486,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 40,
+        "frame_number": 599,
+        "timestamp_seconds": 19.987,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 41,
+        "frame_number": 614,
+        "timestamp_seconds": 20.487,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 42,
+        "frame_number": 629,
+        "timestamp_seconds": 20.988,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 43,
+        "frame_number": 644,
+        "timestamp_seconds": 21.488,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 44,
+        "frame_number": 659,
+        "timestamp_seconds": 21.989,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 45,
+        "frame_number": 674,
+        "timestamp_seconds": 22.489,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 46,
+        "frame_number": 689,
+        "timestamp_seconds": 22.99,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 47,
+        "frame_number": 704,
+        "timestamp_seconds": 23.49,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 48,
+        "frame_number": 719,
+        "timestamp_seconds": 23.991,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 49,
+        "frame_number": 734,
+        "timestamp_seconds": 24.491,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 50,
+        "frame_number": 749,
+        "timestamp_seconds": 24.992,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 51,
+        "frame_number": 764,
+        "timestamp_seconds": 25.492,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 52,
+        "frame_number": 779,
+        "timestamp_seconds": 25.993,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 53,
+        "frame_number": 794,
+        "timestamp_seconds": 26.493,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 54,
+        "frame_number": 809,
+        "timestamp_seconds": 26.994,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 55,
+        "frame_number": 824,
+        "timestamp_seconds": 27.494,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 56,
+        "frame_number": 839,
+        "timestamp_seconds": 27.995,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 57,
+        "frame_number": 854,
+        "timestamp_seconds": 28.495,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 58,
+        "frame_number": 869,
+        "timestamp_seconds": 28.996,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 59,
+        "frame_number": 884,
+        "timestamp_seconds": 29.496,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 60,
+        "frame_number": 899,
+        "timestamp_seconds": 29.997,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 61,
+        "frame_number": 914,
+        "timestamp_seconds": 30.497,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 62,
+        "frame_number": 929,
+        "timestamp_seconds": 30.998,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 63,
+        "frame_number": 944,
+        "timestamp_seconds": 31.498,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 64,
+        "frame_number": 959,
+        "timestamp_seconds": 31.999,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 65,
+        "frame_number": 974,
+        "timestamp_seconds": 32.499,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 66,
+        "frame_number": 989,
+        "timestamp_seconds": 33.0,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 67,
+        "frame_number": 1004,
+        "timestamp_seconds": 33.5,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 68,
+        "frame_number": 1019,
+        "timestamp_seconds": 34.001,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 69,
+        "frame_number": 1034,
+        "timestamp_seconds": 34.501,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 70,
+        "frame_number": 1049,
+        "timestamp_seconds": 35.002,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 71,
+        "frame_number": 1064,
+        "timestamp_seconds": 35.502,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 72,
+        "frame_number": 1079,
+        "timestamp_seconds": 36.003,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 73,
+        "frame_number": 1094,
+        "timestamp_seconds": 36.503,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 74,
+        "frame_number": 1109,
+        "timestamp_seconds": 37.004,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 75,
+        "frame_number": 1124,
+        "timestamp_seconds": 37.504,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 76,
+        "frame_number": 1139,
+        "timestamp_seconds": 38.005,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 77,
+        "frame_number": 1154,
+        "timestamp_seconds": 38.505,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 78,
+        "frame_number": 1169,
+        "timestamp_seconds": 39.006,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 79,
+        "frame_number": 1184,
+        "timestamp_seconds": 39.506,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 80,
+        "frame_number": 1199,
+        "timestamp_seconds": 40.007,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      }
+    ]
+  },
+  "video_03": {
+    "video_name": "video_03",
+    "primary_track_steps": 77,
+    "primary_track_person_ids": [
+      1
+    ],
+    "track_score": 1765.687,
+    "status_counts": {
+      "accepted_primary": 77,
+      "accepted_continuation": 0,
+      "ambiguous": 0,
+      "no_detection": 0
+    },
+    "frames": [
+      {
+        "step": 0,
+        "frame_number": 0,
+        "timestamp_seconds": 0.0,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 1,
+        "frame_number": 15,
+        "timestamp_seconds": 0.5,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 2,
+        "frame_number": 30,
+        "timestamp_seconds": 1.0,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 3,
+        "frame_number": 45,
+        "timestamp_seconds": 1.5,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 4,
+        "frame_number": 60,
+        "timestamp_seconds": 2.0,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 5,
+        "frame_number": 75,
+        "timestamp_seconds": 2.5,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 6,
+        "frame_number": 90,
+        "timestamp_seconds": 3.0,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 7,
+        "frame_number": 105,
+        "timestamp_seconds": 3.5,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 8,
+        "frame_number": 120,
+        "timestamp_seconds": 4.0,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 9,
+        "frame_number": 135,
+        "timestamp_seconds": 4.5,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 10,
+        "frame_number": 150,
+        "timestamp_seconds": 5.0,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 11,
+        "frame_number": 165,
+        "timestamp_seconds": 5.5,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 12,
+        "frame_number": 180,
+        "timestamp_seconds": 6.0,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 13,
+        "frame_number": 195,
+        "timestamp_seconds": 6.5,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 14,
+        "frame_number": 210,
+        "timestamp_seconds": 7.0,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 15,
+        "frame_number": 225,
+        "timestamp_seconds": 7.5,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1,
+          2
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 16,
+        "frame_number": 240,
+        "timestamp_seconds": 8.0,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1,
+          2
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 17,
+        "frame_number": 255,
+        "timestamp_seconds": 8.5,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1,
+          2
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 18,
+        "frame_number": 270,
+        "timestamp_seconds": 9.0,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 19,
+        "frame_number": 285,
+        "timestamp_seconds": 9.5,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 20,
+        "frame_number": 300,
+        "timestamp_seconds": 10.0,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 21,
+        "frame_number": 315,
+        "timestamp_seconds": 10.5,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 22,
+        "frame_number": 330,
+        "timestamp_seconds": 11.0,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 23,
+        "frame_number": 345,
+        "timestamp_seconds": 11.5,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 24,
+        "frame_number": 360,
+        "timestamp_seconds": 12.0,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 25,
+        "frame_number": 375,
+        "timestamp_seconds": 12.5,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 26,
+        "frame_number": 390,
+        "timestamp_seconds": 13.0,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 27,
+        "frame_number": 405,
+        "timestamp_seconds": 13.5,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 28,
+        "frame_number": 420,
+        "timestamp_seconds": 14.0,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 29,
+        "frame_number": 435,
+        "timestamp_seconds": 14.5,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 30,
+        "frame_number": 450,
+        "timestamp_seconds": 15.0,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 31,
+        "frame_number": 465,
+        "timestamp_seconds": 15.5,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 32,
+        "frame_number": 480,
+        "timestamp_seconds": 16.0,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 33,
+        "frame_number": 495,
+        "timestamp_seconds": 16.5,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 34,
+        "frame_number": 510,
+        "timestamp_seconds": 17.0,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 35,
+        "frame_number": 525,
+        "timestamp_seconds": 17.5,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 36,
+        "frame_number": 540,
+        "timestamp_seconds": 18.0,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 37,
+        "frame_number": 555,
+        "timestamp_seconds": 18.5,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 38,
+        "frame_number": 570,
+        "timestamp_seconds": 19.0,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 39,
+        "frame_number": 585,
+        "timestamp_seconds": 19.5,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 40,
+        "frame_number": 600,
+        "timestamp_seconds": 20.0,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 41,
+        "frame_number": 615,
+        "timestamp_seconds": 20.5,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 42,
+        "frame_number": 630,
+        "timestamp_seconds": 21.0,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 43,
+        "frame_number": 645,
+        "timestamp_seconds": 21.5,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 44,
+        "frame_number": 660,
+        "timestamp_seconds": 22.0,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1,
+          2
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 45,
+        "frame_number": 675,
+        "timestamp_seconds": 22.5,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 46,
+        "frame_number": 690,
+        "timestamp_seconds": 23.0,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 47,
+        "frame_number": 705,
+        "timestamp_seconds": 23.5,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 48,
+        "frame_number": 720,
+        "timestamp_seconds": 24.0,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 49,
+        "frame_number": 735,
+        "timestamp_seconds": 24.5,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 50,
+        "frame_number": 750,
+        "timestamp_seconds": 25.0,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 51,
+        "frame_number": 765,
+        "timestamp_seconds": 25.5,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 52,
+        "frame_number": 780,
+        "timestamp_seconds": 26.0,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 53,
+        "frame_number": 795,
+        "timestamp_seconds": 26.5,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 54,
+        "frame_number": 810,
+        "timestamp_seconds": 27.0,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 55,
+        "frame_number": 825,
+        "timestamp_seconds": 27.5,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 56,
+        "frame_number": 840,
+        "timestamp_seconds": 28.0,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 57,
+        "frame_number": 855,
+        "timestamp_seconds": 28.5,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 58,
+        "frame_number": 870,
+        "timestamp_seconds": 29.0,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 59,
+        "frame_number": 885,
+        "timestamp_seconds": 29.5,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 60,
+        "frame_number": 900,
+        "timestamp_seconds": 30.0,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 61,
+        "frame_number": 915,
+        "timestamp_seconds": 30.5,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 62,
+        "frame_number": 930,
+        "timestamp_seconds": 31.0,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 63,
+        "frame_number": 945,
+        "timestamp_seconds": 31.5,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 64,
+        "frame_number": 960,
+        "timestamp_seconds": 32.0,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 65,
+        "frame_number": 975,
+        "timestamp_seconds": 32.5,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 66,
+        "frame_number": 990,
+        "timestamp_seconds": 33.0,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 67,
+        "frame_number": 1005,
+        "timestamp_seconds": 33.5,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 68,
+        "frame_number": 1020,
+        "timestamp_seconds": 34.0,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 69,
+        "frame_number": 1035,
+        "timestamp_seconds": 34.5,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 70,
+        "frame_number": 1050,
+        "timestamp_seconds": 35.0,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 71,
+        "frame_number": 1065,
+        "timestamp_seconds": 35.5,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 72,
+        "frame_number": 1080,
+        "timestamp_seconds": 36.0,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 73,
+        "frame_number": 1095,
+        "timestamp_seconds": 36.5,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 74,
+        "frame_number": 1110,
+        "timestamp_seconds": 37.0,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 75,
+        "frame_number": 1125,
+        "timestamp_seconds": 37.5,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 76,
+        "frame_number": 1140,
+        "timestamp_seconds": 38.0,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      }
+    ]
+  },
+  "video_04": {
+    "video_name": "video_04",
+    "primary_track_steps": 11,
+    "primary_track_person_ids": [
+      1
+    ],
+    "track_score": 224.611,
+    "status_counts": {
+      "accepted_primary": 11,
+      "accepted_continuation": 13,
+      "ambiguous": 0,
+      "no_detection": 13
+    },
+    "frames": [
+      {
+        "step": 0,
+        "frame_number": 0,
+        "timestamp_seconds": 0.0,
+        "status": "accepted_continuation",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "sole detected person before dominant track start",
+        "centroid_distance_to_track": null
+      },
+      {
+        "step": 1,
+        "frame_number": 12,
+        "timestamp_seconds": 0.501,
+        "status": "accepted_continuation",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "single spatially compatible continuation/re-acquisition of subject track",
+        "centroid_distance_to_track": 0.0466
+      },
+      {
+        "step": 2,
+        "frame_number": 24,
+        "timestamp_seconds": 1.001,
+        "status": "accepted_continuation",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "single spatially compatible continuation/re-acquisition of subject track",
+        "centroid_distance_to_track": 0.0258
+      },
+      {
+        "step": 3,
+        "frame_number": 36,
+        "timestamp_seconds": 1.502,
+        "status": "no_detection",
+        "selected_person_id": null,
+        "candidate_person_ids": [],
+        "reason": "no person detected on this sampled frame",
+        "centroid_distance_to_track": null
+      },
+      {
+        "step": 4,
+        "frame_number": 48,
+        "timestamp_seconds": 2.002,
+        "status": "accepted_continuation",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "single spatially compatible continuation/re-acquisition of subject track",
+        "centroid_distance_to_track": 0.115
+      },
+      {
+        "step": 5,
+        "frame_number": 60,
+        "timestamp_seconds": 2.503,
+        "status": "accepted_continuation",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "single spatially compatible continuation/re-acquisition of subject track",
+        "centroid_distance_to_track": 0.0651
+      },
+      {
+        "step": 6,
+        "frame_number": 72,
+        "timestamp_seconds": 3.003,
+        "status": "accepted_continuation",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "single spatially compatible continuation/re-acquisition of subject track",
+        "centroid_distance_to_track": 0.042
+      },
+      {
+        "step": 7,
+        "frame_number": 84,
+        "timestamp_seconds": 3.504,
+        "status": "accepted_continuation",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "single spatially compatible continuation/re-acquisition of subject track",
+        "centroid_distance_to_track": 0.0392
+      },
+      {
+        "step": 8,
+        "frame_number": 96,
+        "timestamp_seconds": 4.004,
+        "status": "accepted_continuation",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "single spatially compatible continuation/re-acquisition of subject track",
+        "centroid_distance_to_track": 0.1903
+      },
+      {
+        "step": 9,
+        "frame_number": 108,
+        "timestamp_seconds": 4.505,
+        "status": "no_detection",
+        "selected_person_id": null,
+        "candidate_person_ids": [],
+        "reason": "no person detected on this sampled frame",
+        "centroid_distance_to_track": null
+      },
+      {
+        "step": 10,
+        "frame_number": 120,
+        "timestamp_seconds": 5.005,
+        "status": "accepted_continuation",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "single spatially compatible continuation/re-acquisition of subject track",
+        "centroid_distance_to_track": 0.0301
+      },
+      {
+        "step": 11,
+        "frame_number": 132,
+        "timestamp_seconds": 5.506,
+        "status": "accepted_continuation",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "single spatially compatible continuation/re-acquisition of subject track",
+        "centroid_distance_to_track": 0.0364
+      },
+      {
+        "step": 12,
+        "frame_number": 144,
+        "timestamp_seconds": 6.006,
+        "status": "accepted_continuation",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "single spatially compatible continuation/re-acquisition of subject track",
+        "centroid_distance_to_track": 0.0263
+      },
+      {
+        "step": 13,
+        "frame_number": 156,
+        "timestamp_seconds": 6.507,
+        "status": "no_detection",
+        "selected_person_id": null,
+        "candidate_person_ids": [],
+        "reason": "no person detected on this sampled frame",
+        "centroid_distance_to_track": null
+      },
+      {
+        "step": 14,
+        "frame_number": 168,
+        "timestamp_seconds": 7.007,
+        "status": "no_detection",
+        "selected_person_id": null,
+        "candidate_person_ids": [],
+        "reason": "no person detected on this sampled frame",
+        "centroid_distance_to_track": null
+      },
+      {
+        "step": 15,
+        "frame_number": 180,
+        "timestamp_seconds": 7.508,
+        "status": "no_detection",
+        "selected_person_id": null,
+        "candidate_person_ids": [],
+        "reason": "no person detected on this sampled frame",
+        "centroid_distance_to_track": null
+      },
+      {
+        "step": 16,
+        "frame_number": 192,
+        "timestamp_seconds": 8.008,
+        "status": "accepted_continuation",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "single spatially compatible continuation/re-acquisition of subject track",
+        "centroid_distance_to_track": 0.0964
+      },
+      {
+        "step": 17,
+        "frame_number": 204,
+        "timestamp_seconds": 8.509,
+        "status": "accepted_continuation",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "single spatially compatible continuation/re-acquisition of subject track",
+        "centroid_distance_to_track": 0.0906
+      },
+      {
+        "step": 18,
+        "frame_number": 216,
+        "timestamp_seconds": 9.009,
+        "status": "no_detection",
+        "selected_person_id": null,
+        "candidate_person_ids": [],
+        "reason": "no person detected on this sampled frame",
+        "centroid_distance_to_track": null
+      },
+      {
+        "step": 19,
+        "frame_number": 228,
+        "timestamp_seconds": 9.51,
+        "status": "no_detection",
+        "selected_person_id": null,
+        "candidate_person_ids": [],
+        "reason": "no person detected on this sampled frame",
+        "centroid_distance_to_track": null
+      },
+      {
+        "step": 20,
+        "frame_number": 240,
+        "timestamp_seconds": 10.01,
+        "status": "no_detection",
+        "selected_person_id": null,
+        "candidate_person_ids": [],
+        "reason": "no person detected on this sampled frame",
+        "centroid_distance_to_track": null
+      },
+      {
+        "step": 21,
+        "frame_number": 252,
+        "timestamp_seconds": 10.511,
+        "status": "no_detection",
+        "selected_person_id": null,
+        "candidate_person_ids": [],
+        "reason": "no person detected on this sampled frame",
+        "centroid_distance_to_track": null
+      },
+      {
+        "step": 22,
+        "frame_number": 264,
+        "timestamp_seconds": 11.011,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 23,
+        "frame_number": 276,
+        "timestamp_seconds": 11.512,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 24,
+        "frame_number": 288,
+        "timestamp_seconds": 12.012,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 25,
+        "frame_number": 300,
+        "timestamp_seconds": 12.513,
+        "status": "no_detection",
+        "selected_person_id": null,
+        "candidate_person_ids": [],
+        "reason": "no person detected on this sampled frame",
+        "centroid_distance_to_track": null
+      },
+      {
+        "step": 26,
+        "frame_number": 312,
+        "timestamp_seconds": 13.013,
+        "status": "no_detection",
+        "selected_person_id": null,
+        "candidate_person_ids": [],
+        "reason": "no person detected on this sampled frame",
+        "centroid_distance_to_track": null
+      },
+      {
+        "step": 27,
+        "frame_number": 324,
+        "timestamp_seconds": 13.514,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1,
+          2
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 28,
+        "frame_number": 336,
+        "timestamp_seconds": 14.014,
+        "status": "no_detection",
+        "selected_person_id": null,
+        "candidate_person_ids": [],
+        "reason": "no person detected on this sampled frame",
+        "centroid_distance_to_track": null
+      },
+      {
+        "step": 29,
+        "frame_number": 348,
+        "timestamp_seconds": 14.515,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 30,
+        "frame_number": 360,
+        "timestamp_seconds": 15.015,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 31,
+        "frame_number": 372,
+        "timestamp_seconds": 15.516,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 32,
+        "frame_number": 384,
+        "timestamp_seconds": 16.016,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 33,
+        "frame_number": 396,
+        "timestamp_seconds": 16.517,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 34,
+        "frame_number": 408,
+        "timestamp_seconds": 17.017,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 35,
+        "frame_number": 420,
+        "timestamp_seconds": 17.518,
+        "status": "no_detection",
+        "selected_person_id": null,
+        "candidate_person_ids": [],
+        "reason": "no person detected on this sampled frame",
+        "centroid_distance_to_track": null
+      },
+      {
+        "step": 36,
+        "frame_number": 432,
+        "timestamp_seconds": 18.018,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      }
+    ]
+  },
+  "video_05": {
+    "video_name": "video_05",
+    "primary_track_steps": 81,
+    "primary_track_person_ids": [
+      1
+    ],
+    "track_score": 1892.845,
+    "status_counts": {
+      "accepted_primary": 81,
+      "accepted_continuation": 0,
+      "ambiguous": 0,
+      "no_detection": 0
+    },
+    "frames": [
+      {
+        "step": 0,
+        "frame_number": 0,
+        "timestamp_seconds": 0.0,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1,
+          2
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 1,
+        "frame_number": 15,
+        "timestamp_seconds": 0.501,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 2,
+        "frame_number": 30,
+        "timestamp_seconds": 1.001,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 3,
+        "frame_number": 45,
+        "timestamp_seconds": 1.502,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 4,
+        "frame_number": 60,
+        "timestamp_seconds": 2.002,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 5,
+        "frame_number": 75,
+        "timestamp_seconds": 2.503,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 6,
+        "frame_number": 90,
+        "timestamp_seconds": 3.003,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1,
+          2
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 7,
+        "frame_number": 105,
+        "timestamp_seconds": 3.504,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 8,
+        "frame_number": 120,
+        "timestamp_seconds": 4.004,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1,
+          2
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 9,
+        "frame_number": 135,
+        "timestamp_seconds": 4.505,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1,
+          2
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 10,
+        "frame_number": 150,
+        "timestamp_seconds": 5.005,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 11,
+        "frame_number": 165,
+        "timestamp_seconds": 5.506,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 12,
+        "frame_number": 180,
+        "timestamp_seconds": 6.006,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 13,
+        "frame_number": 195,
+        "timestamp_seconds": 6.507,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1,
+          2
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 14,
+        "frame_number": 210,
+        "timestamp_seconds": 7.007,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 15,
+        "frame_number": 225,
+        "timestamp_seconds": 7.508,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 16,
+        "frame_number": 240,
+        "timestamp_seconds": 8.008,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 17,
+        "frame_number": 255,
+        "timestamp_seconds": 8.509,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 18,
+        "frame_number": 270,
+        "timestamp_seconds": 9.009,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1,
+          2
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 19,
+        "frame_number": 285,
+        "timestamp_seconds": 9.51,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 20,
+        "frame_number": 300,
+        "timestamp_seconds": 10.01,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 21,
+        "frame_number": 315,
+        "timestamp_seconds": 10.511,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 22,
+        "frame_number": 330,
+        "timestamp_seconds": 11.011,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 23,
+        "frame_number": 345,
+        "timestamp_seconds": 11.512,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 24,
+        "frame_number": 360,
+        "timestamp_seconds": 12.012,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 25,
+        "frame_number": 375,
+        "timestamp_seconds": 12.513,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 26,
+        "frame_number": 390,
+        "timestamp_seconds": 13.013,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1,
+          2
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 27,
+        "frame_number": 405,
+        "timestamp_seconds": 13.514,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 28,
+        "frame_number": 420,
+        "timestamp_seconds": 14.014,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 29,
+        "frame_number": 435,
+        "timestamp_seconds": 14.515,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 30,
+        "frame_number": 450,
+        "timestamp_seconds": 15.015,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 31,
+        "frame_number": 465,
+        "timestamp_seconds": 15.516,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 32,
+        "frame_number": 480,
+        "timestamp_seconds": 16.016,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 33,
+        "frame_number": 495,
+        "timestamp_seconds": 16.517,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 34,
+        "frame_number": 509,
+        "timestamp_seconds": 16.984,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1,
+          2
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 35,
+        "frame_number": 524,
+        "timestamp_seconds": 17.484,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1,
+          2
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 36,
+        "frame_number": 539,
+        "timestamp_seconds": 17.985,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 37,
+        "frame_number": 554,
+        "timestamp_seconds": 18.485,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 38,
+        "frame_number": 569,
+        "timestamp_seconds": 18.986,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 39,
+        "frame_number": 584,
+        "timestamp_seconds": 19.486,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 40,
+        "frame_number": 599,
+        "timestamp_seconds": 19.987,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1,
+          2
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 41,
+        "frame_number": 614,
+        "timestamp_seconds": 20.487,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 42,
+        "frame_number": 629,
+        "timestamp_seconds": 20.988,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 43,
+        "frame_number": 644,
+        "timestamp_seconds": 21.488,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 44,
+        "frame_number": 659,
+        "timestamp_seconds": 21.989,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 45,
+        "frame_number": 674,
+        "timestamp_seconds": 22.489,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 46,
+        "frame_number": 689,
+        "timestamp_seconds": 22.99,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 47,
+        "frame_number": 704,
+        "timestamp_seconds": 23.49,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 48,
+        "frame_number": 719,
+        "timestamp_seconds": 23.991,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 49,
+        "frame_number": 734,
+        "timestamp_seconds": 24.491,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 50,
+        "frame_number": 749,
+        "timestamp_seconds": 24.992,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 51,
+        "frame_number": 764,
+        "timestamp_seconds": 25.492,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 52,
+        "frame_number": 779,
+        "timestamp_seconds": 25.993,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 53,
+        "frame_number": 794,
+        "timestamp_seconds": 26.493,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 54,
+        "frame_number": 809,
+        "timestamp_seconds": 26.994,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 55,
+        "frame_number": 824,
+        "timestamp_seconds": 27.494,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 56,
+        "frame_number": 839,
+        "timestamp_seconds": 27.995,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 57,
+        "frame_number": 854,
+        "timestamp_seconds": 28.495,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 58,
+        "frame_number": 869,
+        "timestamp_seconds": 28.996,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 59,
+        "frame_number": 884,
+        "timestamp_seconds": 29.496,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 60,
+        "frame_number": 899,
+        "timestamp_seconds": 29.997,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 61,
+        "frame_number": 914,
+        "timestamp_seconds": 30.497,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 62,
+        "frame_number": 929,
+        "timestamp_seconds": 30.998,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 63,
+        "frame_number": 944,
+        "timestamp_seconds": 31.498,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 64,
+        "frame_number": 959,
+        "timestamp_seconds": 31.999,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 65,
+        "frame_number": 974,
+        "timestamp_seconds": 32.499,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 66,
+        "frame_number": 989,
+        "timestamp_seconds": 33.0,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 67,
+        "frame_number": 1004,
+        "timestamp_seconds": 33.5,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 68,
+        "frame_number": 1019,
+        "timestamp_seconds": 34.001,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 69,
+        "frame_number": 1034,
+        "timestamp_seconds": 34.501,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 70,
+        "frame_number": 1049,
+        "timestamp_seconds": 35.002,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 71,
+        "frame_number": 1064,
+        "timestamp_seconds": 35.502,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 72,
+        "frame_number": 1079,
+        "timestamp_seconds": 36.003,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 73,
+        "frame_number": 1094,
+        "timestamp_seconds": 36.503,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 74,
+        "frame_number": 1109,
+        "timestamp_seconds": 37.004,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 75,
+        "frame_number": 1124,
+        "timestamp_seconds": 37.504,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 76,
+        "frame_number": 1139,
+        "timestamp_seconds": 38.005,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 77,
+        "frame_number": 1154,
+        "timestamp_seconds": 38.505,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 78,
+        "frame_number": 1169,
+        "timestamp_seconds": 39.006,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 79,
+        "frame_number": 1184,
+        "timestamp_seconds": 39.506,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1,
+          2
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      },
+      {
+        "step": 80,
+        "frame_number": 1199,
+        "timestamp_seconds": 40.007,
+        "status": "accepted_primary",
+        "selected_person_id": 1,
+        "candidate_person_ids": [
+          1
+        ],
+        "reason": "belongs to dominant persistent subject track",
+        "centroid_distance_to_track": 0.0
+      }
+    ]
+  }
+}

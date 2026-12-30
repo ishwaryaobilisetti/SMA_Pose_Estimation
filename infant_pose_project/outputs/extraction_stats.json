@@ -1,0 +1,59 @@
+{
+  "model_name": "yolov8n-pose.pt",
+  "device": "cpu",
+  "sample_fps": 2.0,
+  "confidence_threshold": 0.25,
+  "stats": [
+    {
+      "video_name": "video_01",
+      "source_url": "https://www.youtube.com/watch?v=i0UsldY4Ue4",
+      "status": "processed",
+      "frames_sampled": 81,
+      "frames_with_detections": 81,
+      "persons_detected": 81,
+      "processing_seconds": 14.86,
+      "error": ""
+    },
+    {
+      "video_name": "video_02",
+      "source_url": "https://www.youtube.com/watch?v=-jPCnDj2Xec",
+      "status": "processed",
+      "frames_sampled": 81,
+      "frames_with_detections": 81,
+      "persons_detected": 83,
+      "processing_seconds": 16.19,
+      "error": ""
+    },
+    {
+      "video_name": "video_03",
+      "source_url": "https://www.youtube.com/watch?v=VBooggBCKbI",
+      "status": "processed",
+      "frames_sampled": 77,
+      "frames_with_detections": 77,
+      "persons_detected": 81,
+      "processing_seconds": 7.96,
+      "error": ""
+    },
+    {
+      "video_name": "video_04",
+      "source_url": "https://www.youtube.com/watch?v=rPt8wwFfO2Q",
+      "status": "processed",
+      "frames_sampled": 37,
+      "frames_with_detections": 24,
+      "persons_detected": 25,
+      "processing_seconds": 3.34,
+      "error": ""
+    },
+    {
+      "video_name": "video_05",
+      "source_url": "https://www.youtube.com/watch?v=ruQFuc3k444",
+      "status": "processed",
+      "frames_sampled": 81,
+      "frames_with_detections": 81,
+      "persons_detected": 92,
+      "processing_seconds": 6.95,
+      "error": ""
+    }
+  ],
+  "total_rows": 6154
+}
